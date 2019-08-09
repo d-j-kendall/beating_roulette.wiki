@@ -1,5 +1,3 @@
-# **Training Yolo**
-
 I followed the tutorial by [WyattAutomation](https://github.com/WyattAutomation/Train-YOLOv3-with-OpenImagesV4) and used a pytorch implementation by [Ultralytics/yolov3](https://github.com/ultralytics/yolov3)
 
 ## How YOLOv3 Training Works
