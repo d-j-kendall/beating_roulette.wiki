@@ -5,4 +5,5 @@ This project is my senior design project. We are attempting to use machine learn
 
 The idea is to acquire position data from the ball and zero-fret (single green zero pockets) using real-time object detection ([yolov3](https://github.com/ultralytics/yolov3)).
 
-## [Training Yolo](https://github.com/dkendall100/beating_roulette/wiki/Training-Yolo-Tutorial)
+## Tutorials
+1. [Training Yolo](https://github.com/dkendall100/beating_roulette/wiki/Training-Yolo-Tutorial)
