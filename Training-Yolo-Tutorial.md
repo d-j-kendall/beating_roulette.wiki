@@ -1,5 +1,7 @@
 # Specifying training data
 
+
+
 Below is an an example of the .data file in your data folder. This file specifies training data configurations, data set location, and labels.
 
 **You can specify your '.data' file with this command**
@@ -92,8 +94,17 @@ python3 train.py -- batch-size bactch_size_here --epoch set_epochs_here --data-c
 python3 test.py --batch-size 10 --weights weights/latest.pt --data-cfg data/Ball.data --cfg cfg/Ball.cfg
 ```
 
+## Training Data
+
+Here are some images of a specific wheel which are annotated which you can train your model on.
+
+[Annotated Images](https://drive.google.com/drive/folders/1DG8OIZ8mJ2Fl_JoLhNabls2lGOGM78xv?usp=sharing)
+
+I will add more as we progress.
+
 ## References
 [Good overview of yolo cfg](https://github.com/AlexeyAB/darknet#how-to-train-to-detect-your-custom-objects)
 
 [Using MTurk to Annotate and Train](https://towardsdatascience.com/tutorial-build-an-object-detection-system-using-yolo-9a930513643a)
+
 
